@@ -6,7 +6,7 @@ using SohoTavern.Api.Models;
 
 namespace SohoTavern.Api.Services;
 
-public class TokenService
+public class TokenService : ITokenService
 {
     private readonly IConfiguration _config;
 

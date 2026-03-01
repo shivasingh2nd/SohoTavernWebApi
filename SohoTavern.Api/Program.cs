@@ -49,9 +49,8 @@ builder.Services.AddAuthorization(options =>
 });
 
 builder.Services.AddScoped<TokenService>();
-// TODO: Add IUserService, IChecklistService
-builder.Services.AddScoped<UserService>();
-builder.Services.AddScoped<ChecklistService>();
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IChecklistService, ChecklistService>();
 
 builder.Services.AddControllers()
     .AddJsonOptions(options =>

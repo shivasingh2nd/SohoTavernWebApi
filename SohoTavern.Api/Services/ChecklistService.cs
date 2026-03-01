@@ -4,7 +4,7 @@ using SohoTavern.Api.Shared;
 
 namespace SohoTavern.Api.Services;
 
-public class ChecklistService
+public class ChecklistService : IChecklistService
 {
     private readonly IChecklistRepository _repo;
 

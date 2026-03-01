@@ -10,7 +10,6 @@ public class GlobalExceptionHandler : IExceptionHandler
     {
         var (status, statusCode, message) = exception switch
         {
-            // ── Custom Exceptions ─────────────────────────────────────────────
             NotFoundException ex => ("fail", 404, ex.Message),
             UnauthorizedException ex => ("fail", 403, ex.Message),
             BadRequestException ex => ("fail", 400, ex.Message),
@@ -24,16 +23,13 @@ public class GlobalExceptionHandler : IExceptionHandler
             DbUpdateException ex
                 => ("error", 500, $"A database error occurred: {ex.InnerException?.Message ?? ex.Message}"),
 
-            // ── Argument / Validation Errors ──────────────────────────────────
             ArgumentNullException ex => ("fail", 400, $"A required value is missing: {ex.ParamName}"),
             ArgumentException ex => ("fail", 400, ex.Message),
             InvalidOperationException ex => ("fail", 400, ex.Message),
             FormatException => ("fail", 400, "One or more fields contain an invalid format."),
 
-            // ── Unauthorized (JWT / Auth) ─────────────────────────────────────
             UnauthorizedAccessException ex => ("fail", 403, ex.Message),
 
-            // ── Catch-all ─────────────────────────────────────────────────────
             _ => ("error", 500, "Something went wrong on our end. Please try again later.")
         };
 

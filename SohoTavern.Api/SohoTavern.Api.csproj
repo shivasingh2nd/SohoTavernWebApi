@@ -30,7 +30,6 @@
       <Folder Include="Models/DTOs/" />
       <Folder Include="Models/Responses/" />
       <Folder Include="Repositories/" />
-      <Folder Include="Services/" />
       <Folder Include="Shared/" />
     </ItemGroup>
 

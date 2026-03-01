@@ -5,7 +5,7 @@ using SohoTavern.Api.Shared;
 
 namespace SohoTavern.Api.Services;
 
-public class UserService
+public class UserService : IUserService
 {
     private readonly IUserRepository _userRepo;
     private readonly TokenService _tokenService;
