@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SohoTavern.Api", "SohoTavern.Api\SohoTavern.Api.csproj", "{6AD7FFC1-BE8C-4A38-A483-2775DE2B0439}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AD7FFC1-BE8C-4A38-A483-2775DE2B0439}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AD7FFC1-BE8C-4A38-A483-2775DE2B0439}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AD7FFC1-BE8C-4A38-A483-2775DE2B0439}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AD7FFC1-BE8C-4A38-A483-2775DE2B0439}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
